@@ -1,0 +1,45 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="420" viewBox="0 0 1600 420">
+  <defs>
+    <radialGradient id="bg">
+      <stop offset="0%" stop-color="#25131b"/>
+      <stop offset="100%" stop-color="#0B0D12"/>
+    </radialGradient>
+    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
+      <path d="M42 0H0V42" fill="none" stroke="#7F1D2D" stroke-opacity=".22" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1600" height="420" fill="url(#bg)"/>
+  <rect width="1600" height="420" fill="url(#grid)"/>
+
+  <g fill="none" stroke="#A33B46" stroke-width="1.5" opacity=".65">
+    <path d="M0 110H250L300 160H520L570 110H850">
+      <animate attributeName="stroke-dasharray" values="0 1200;1200 0" dur="8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M1600 300H1350L1300 250H1080L1030 300H800">
+      <animate attributeName="stroke-dasharray" values="0 1200;1200 0" dur="10s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <g fill="#D3A0A5">
+    <circle cx="300" cy="160" r="3">
+      <animate attributeName="opacity" values=".2;1;.2" dur="2.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1300" cy="250" r="3">
+      <animate attributeName="opacity" values="1;.2;1" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="800" cy="210" r="2">
+      <animate attributeName="r" values="2;5;2" dur="3.5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <g fill="none" stroke="#7F1D2D" opacity=".35">
+    <circle cx="800" cy="210" r="90">
+      <animate attributeName="r" values="75;115;75" dur="7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="800" cy="210" r="130">
+      <animate attributeName="opacity" values=".1;.5;.1" dur="5s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
