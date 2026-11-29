@@ -2,287 +2,233 @@
 
 <img src="assets/profile-hero.svg" width="100%" alt="Shehani Lakshika Chandrakumar — Cybersecurity, AI and GRC"/>
 
-<a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=F87171&center=true&vCenter=true&width=760&lines=Cybersecurity+Engineering;Artificial+Intelligence+%26+Machine+Learning;Governance%2C+Risk+%26+Compliance;Building+Trustworthy+Digital+Systems">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=F87171&center=true&vCenter=true&width=760&lines=Cybersecurity+Engineering;Artificial+Intelligence+%26+Machine+Learning;Governance%2C+Risk+%26+Compliance;Building+Trustworthy+Digital+Systems" alt="Animated professional roles"/>
-</a>
-
-[![GitHub](https://img.shields.io/badge/GITHUB-PORTFOLIO-18181B?style=for-the-badge&logo=github)](https://github.com/Sheha-75)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-7F1D2D?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shehani-lakshika-chandrakumar-a614a0341/)
-[![Profile views](https://komarev.com/ghpvc/?username=Sheha-75&style=for-the-badge&color=991B1B&label=PROFILE+VISITORS)](https://github.com/Sheha-75)
-
 **CYBERSECURITY ENGINEERING · ARTIFICIAL INTELLIGENCE · GOVERNANCE, RISK & COMPLIANCE**
+
+[![GitHub](https://img.shields.io/badge/GitHub-Portfolio-18181B?style=for-the-badge&logo=github)](https://github.com/Sheha-75)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7F1D2D?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shehani-lakshika-chandrakumar-a614a0341/)
+[![Profile views](https://komarev.com/ghpvc/?username=Sheha-75&style=for-the-badge&color=991B1B&label=PROFILE+VISITORS)](https://github.com/Sheha-75)
 
 </div>
 
 ---
 
-## 01 / ABOUT ME
+## 01 / PROFILE
 
-I'm **Shehani Chandrakumar**, an undergraduate pursuing a BSc (Hons) in Information Technology, specializing in Cyber Security at the **Sri Lanka Institute of Information Technology (SLIIT)**.
+I'm **Shehani Lakshika Chandrakumar**, an undergraduate pursuing a BSc (Hons) in Information Technology, specializing in Cyber Security at the **Sri Lanka Institute of Information Technology (SLIIT)**.
 
-My interests sit at the intersection of cybersecurity engineering, artificial intelligence, information security governance and secure software development. I enjoy turning technical concepts into practical systems and documenting the engineering decisions behind them.
+My interests span cybersecurity engineering, artificial intelligence, information security governance and secure software development. I focus on practical projects that connect technical implementation with security, reliability and responsible technology use.
 
-### Professional interests
+### Areas of interest
 
 - **Cybersecurity:** network security, threat analysis, digital forensics and incident response.
 - **AI & machine learning:** intelligent security, predictive analytics and responsible AI.
 - **GRC:** ISO/IEC 27001, NIST Cybersecurity Framework, risk assessment and compliance.
 - **Software engineering:** secure backend development, API design, databases and DevSecOps.
 
-## 02 / WHAT I DO
+## 02 / ENGINEERING CAPABILITIES
 
 | Capability | Focus |
 |---|---|
-| **Cybersecurity engineering** | Network analysis, threat detection, DFIR and security assessment |
-| **AI & intelligent systems** | Machine learning, AI-assisted analysis and automation |
-| **Governance, risk & compliance** | Security risk, ISO/IEC 27001, NIST CSF and governance |
-| **Software engineering** | Java, Python, Spring Boot, FastAPI, React and PostgreSQL |
+| Cybersecurity engineering | Network analysis, threat detection, DFIR and security assessment |
+| AI & intelligent systems | Machine learning, AI-assisted analysis and automation |
+| Governance, risk & compliance | Security risk, ISO/IEC 27001, NIST CSF and governance |
+| Software engineering | Java, Python, Spring Boot, FastAPI, React and PostgreSQL |
 
-## 03 / FEATURED ENGINEERING PROJECTS
+## 03 / SELECTED ENGINEERING PROJECTS
 
-The project diagrams below are portfolio-level overviews. For projects where the full source architecture has not been inspected, they are intentionally labelled conceptual rather than presented as verified implementation diagrams.
+The following portfolio includes all 11 public repositories shown in my GitHub account. Each project overview is visible below rather than hidden inside collapsed sections. Diagrams are high-level portfolio illustrations; consult each repository for implementation details.
 
-<details>
-<summary><strong>01. SentinelAIGov</strong> — AI GOVERNANCE / GRC</summary>
+### 01 · SentinelAIGov
 
-<p><strong>AI Risk Assessment · Shadow AI Detection · Governance</strong></p>
+<sub>AI GOVERNANCE / GRC</sub>
+
+**AI Risk Assessment · Shadow AI Detection · Governance**
 
 An AI governance platform focused on AI-related risk assessment, Shadow AI detection and enterprise governance.
 
-<img src="assets/SentinelAIGov-overview.svg" width="100%" alt="SentinelAIGov project overview"/>
+<img src="assets/SentinelAIGov-overview.svg" width="100%" alt="SentinelAIGov architecture overview"/>
 
-**Engineering focus:** AI risk assessment · Shadow AI detection · AI governance · Enterprise risk management
+**Engineering focus:** AI risk assessment; Shadow AI detection; AI governance; enterprise risk management.
 
-**Technology / tools:** Python · FastAPI · AI / ML · Governance
+[View repository](https://github.com/Sheha-75/SentinelAIGov)
 
-[Open repository](https://github.com/Sheha-75/SentinelAIGov)
+<hr/>
 
-<sub>Architecture illustration is a conceptual portfolio view; confirm each component against the current source before treating it as an implementation diagram.</sub>
+### 02 · CARE — Cyber Attack Reconstruction Engine
 
-</details>
+<sub>DIGITAL FORENSICS / DFIR</sub>
 
-<details>
-<summary><strong>02. CARE — Cyber Attack Reconstruction Engine</strong> — DIGITAL FORENSICS / DFIR</summary>
-
-<p><strong>AI-assisted Digital Forensics & Incident Response</strong></p>
+**AI-assisted Digital Forensics & Incident Response**
 
 A DFIR platform designed to reconstruct cyber incidents from forensic evidence, correlate security events, generate attack timelines and support investigations.
 
-<img src="assets/CARE---Cyber-Attack-Reconstruction-Engine-overview.svg" width="100%" alt="CARE — Cyber Attack Reconstruction Engine project overview"/>
+<img src="assets/CARE---Cyber-Attack-Reconstruction-Engine-overview.svg" width="100%" alt="CARE — Cyber Attack Reconstruction Engine architecture overview"/>
 
-**Engineering focus:** Evidence preservation · Chain of custody · Event correlation · Incident timelines · MITRE ATT&CK mapping
+**Engineering focus:** Evidence preservation; chain of custody; event correlation; incident timelines; MITRE ATT&CK mapping.
 
-**Technology / tools:** Java 21 · Spring Boot · Spring Security · PostgreSQL · Python · React · TypeScript
+[View repository](https://github.com/Sheha-75/CARE---Cyber-Attack-Reconstruction-Engine)
 
-[Open repository](https://github.com/Sheha-75/CARE---Cyber-Attack-Reconstruction-Engine)
+<hr/>
 
-<sub>Architecture illustration is a conceptual portfolio view based on the project description; verify the implemented modules in the repository.</sub>
+### 03 · UrbanFlow AI
 
-</details>
+<sub>MACHINE LEARNING / URBAN MOBILITY</sub>
 
-<details>
-<summary><strong>03. UrbanFlow AI</strong> — MACHINE LEARNING / MOBILITY</summary>
-
-<p><strong>Urban Mobility Analytics & Predictive Operations</strong></p>
+**Urban Mobility Analytics & Predictive Operations**
 
 A two-person SLIIT Codefest Datathon 2026 project processing approximately 48.6 million taxi-trip records across 265 taxi zones for mobility analytics and prediction.
 
-<img src="assets/UrbanFlow_AI-overview.svg" width="100%" alt="UrbanFlow AI project overview"/>
+<img src="assets/UrbanFlow_AI-overview.svg" width="100%" alt="UrbanFlow AI architecture overview"/>
 
-**Engineering focus:** Large-scale trip data quality · Gradient Boosting regression · Fare estimation · Trip-duration forecasting · Zone-level demand insights
+**Engineering focus:** Trip-data quality; Gradient Boosting regression; fare estimation; trip-duration forecasting; zone-level demand insights.
 
-**Technology / tools:** Python · Pandas · PyArrow · Scikit-learn · FastAPI · React · TypeScript · Leaflet
+[View repository](https://github.com/Sheha-75/UrbanFlow_AI)
 
-[Open repository](https://github.com/Sheha-75/UrbanFlow_AI)
+<hr/>
 
-<sub>The diagram summarizes the pipeline described in the portfolio screenshots; validate model and service details against source.</sub>
+### 04 · Last-Commit
 
-</details>
+<sub>FINANCIAL TECHNOLOGY / AI</sub>
 
-<details>
-<summary><strong>04. Last-Commit</strong> — FINANCIAL TECHNOLOGY / AI</summary>
-
-<p><strong>AI-powered financial fraud detection & cybersecurity monitoring</strong></p>
+**AI-powered financial fraud detection & cybersecurity monitoring**
 
 A financial technology and cybersecurity project developed for SLIIT Mini Hackathon 2026.
 
-<img src="assets/Last-Commit-overview.svg" width="100%" alt="Last-Commit project overview"/>
+<img src="assets/Last-Commit-overview.svg" width="100%" alt="Last-Commit architecture overview"/>
 
-**Engineering focus:** Financial fraud detection · AI-based monitoring · Financial technology · Security analytics
+**Engineering focus:** Financial fraud detection; AI-based monitoring; financial technology; security analytics.
 
-**Technology / tools:** TypeScript (repository language shown) · AI / fraud analytics
+[View repository](https://github.com/Sheha-75/Last-Commit)
 
-[Open repository](https://github.com/Sheha-75/Last-Commit)
+<hr/>
 
-<sub>High-level concept diagram only. Add the exact models, data sources and services after checking the repository.</sub>
+### 05 · sentinel-financial
 
-</details>
+<sub>FINANCIAL TECHNOLOGY / FULL STACK</sub>
 
-<details>
-<summary><strong>05. sentinel-financial</strong> — FINANCIAL TECHNOLOGY / FULL STACK</summary>
-
-<p><strong>Enterprise financial technology platform</strong></p>
+**Enterprise financial technology platform**
 
 A financial technology frontend built with React, TypeScript, Vite, Tailwind CSS, Framer Motion and Recharts.
 
-<img src="assets/sentinel-financial-overview.svg" width="100%" alt="sentinel-financial project overview"/>
+<img src="assets/sentinel-financial-overview.svg" width="100%" alt="sentinel-financial architecture overview"/>
 
-**Engineering focus:** Frontend engineering · Financial technology UI · Interactive visualization · Responsive interfaces
+**Engineering focus:** Frontend engineering; financial technology UI; interactive visualization; responsive interfaces.
 
-**Technology / tools:** React · TypeScript · Vite · Tailwind CSS · Framer Motion · Recharts
+[View repository](https://github.com/Sheha-75/sentinel-financial)
 
-[Open repository](https://github.com/Sheha-75/sentinel-financial)
+<hr/>
 
-<sub>UI-level conceptual diagram; add backend and data-flow details only if they exist in the repository.</sub>
+### 06 · IE3142 — DevSecOps Project
 
-</details>
+<sub>DEVSECOPS / SOFTWARE SECURITY</sub>
 
-<details>
-<summary><strong>06. IE3142 — DevSecOps Project</strong> — DEVSECOPS / SOFTWARE SECURITY</summary>
-
-<p><strong>Building and securing a DevSecOps pipeline</strong></p>
+**Building and securing a DevSecOps pipeline**
 
 An academic project focused on building and securing a DevSecOps pipeline.
 
-<img src="assets/IE3142-DevSecOps-Project-overview.svg" width="100%" alt="IE3142 — DevSecOps Project project overview"/>
+<img src="assets/IE3142-DevSecOps-Project-overview.svg" width="100%" alt="IE3142 — DevSecOps Project architecture overview"/>
 
-**Engineering focus:** Secure development practices · Pipeline engineering · Application security · DevSecOps
+**Engineering focus:** Secure development practices; pipeline engineering; application security; DevSecOps.
 
-**Technology / tools:** JavaScript (repository language shown) · DevSecOps
+[View repository](https://github.com/Sheha-75/IE3142-DevSecOps-Project)
 
-[Open repository](https://github.com/Sheha-75/IE3142-DevSecOps-Project)
+<hr/>
 
-<sub>Generic DevSecOps lifecycle illustration; replace stages with the exact tools and jobs used in your pipeline.</sub>
+### 07 · OIBSIP
 
-</details>
+<sub>CYBERSECURITY / PRACTICAL LABS</sub>
 
-## 04 / ADDITIONAL PROJECTS
-
-<details>
-<summary><strong>07. OIBSIP</strong> — CYBERSECURITY / PRACTICAL LABS</summary>
-
-<p><strong>Cybersecurity internship practical projects</strong></p>
+**Cybersecurity internship practical projects**
 
 A collection of practical cybersecurity projects completed under the Oasis Infobyte Security Analyst Internship Program.
 
-<img src="assets/OIBSIP-overview.svg" width="100%" alt="OIBSIP project overview"/>
+<img src="assets/OIBSIP-overview.svg" width="100%" alt="OIBSIP architecture overview"/>
 
-**Engineering focus:** Network scanning · Vulnerability assessment · Traffic analysis · Security documentation
+**Engineering focus:** Network scanning; vulnerability assessment; traffic analysis; security documentation.
 
-**Technology / tools:** Python · Security tools
+[View repository](https://github.com/Sheha-75/OIBSIP)
 
-[Open repository](https://github.com/Sheha-75/OIBSIP)
+<hr/>
 
-<sub>Portfolio-level workflow summary; list individual internship tasks and tools after verifying repository contents.</sub>
+### 08 · AI-Cybersecurity-System
 
-</details>
+<sub>AI / AUTHENTICATION</sub>
 
-<details>
-<summary><strong>08. AI-Cybersecurity-System</strong> — AI / AUTHENTICATION</summary>
-
-<p><strong>AI-based authentication & cybersecurity attack simulations</strong></p>
+**AI-based authentication & cybersecurity attack simulations**
 
 An AI-based authentication project exploring intelligent security mechanisms and cybersecurity attack simulations.
 
-<img src="assets/AI-Cybersecurity-System-overview.svg" width="100%" alt="AI-Cybersecurity-System project overview"/>
+<img src="assets/AI-Cybersecurity-System-overview.svg" width="100%" alt="AI-Cybersecurity-System architecture overview"/>
 
-**Engineering focus:** AI-based authentication · Security mechanisms · Attack simulations · Intelligent security
+**Engineering focus:** AI-based authentication; security mechanisms; attack simulations; intelligent security.
 
-**Technology / tools:** Python
+[View repository](https://github.com/Sheha-75/AI-Cybersecurity-System)
 
-[Open repository](https://github.com/Sheha-75/AI-Cybersecurity-System)
+<hr/>
 
-<sub>Conceptual authentication flow; verify the implemented algorithm and evaluation approach before adding technical claims.</sub>
+### 09 · Network-Traffic-Analysis-Lab
 
-</details>
+<sub>NETWORK SECURITY / ANALYSIS</sub>
 
-<details>
-<summary><strong>09. Network-Traffic-Analysis-Lab</strong> — NETWORK SECURITY / ANALYSIS</summary>
-
-<p><strong>Network monitoring, packet analysis & host discovery</strong></p>
+**Network monitoring, packet analysis & host discovery**
 
 A practical network security lab focused on network monitoring, packet analysis, host discovery, service enumeration and attack-surface assessment.
 
-<img src="assets/Network-Traffic-Analysis-Lab-overview.svg" width="100%" alt="Network-Traffic-Analysis-Lab project overview"/>
+<img src="assets/Network-Traffic-Analysis-Lab-overview.svg" width="100%" alt="Network-Traffic-Analysis-Lab architecture overview"/>
 
-**Engineering focus:** Packet analysis · Host discovery · Service enumeration · Network monitoring
+**Engineering focus:** Packet analysis; host discovery; service enumeration; network monitoring.
 
-**Technology / tools:** Python · Wireshark · Nmap · Scapy · Matplotlib
+[View repository](https://github.com/Sheha-75/Network-Traffic-Analysis-Lab)
 
-[Open repository](https://github.com/Sheha-75/Network-Traffic-Analysis-Lab)
+<hr/>
 
-<sub>High-level lab workflow based on the repository description shown in the profile screenshots.</sub>
+### 10 · ie2102-mini-project
 
-</details>
+<sub>NETWORK PROGRAMMING</sub>
 
-<details>
-<summary><strong>10. ie2102-mini-project</strong> — NETWORK PROGRAMMING</summary>
-
-<p><strong>TCP client-server socket programming in C</strong></p>
+**TCP client-server socket programming in C**
 
 A TCP network programming mini-project demonstrating client-server communication, including iterative and concurrent server models.
 
-<img src="assets/ie2102-mini-project-overview.svg" width="100%" alt="ie2102-mini-project project overview"/>
+<img src="assets/ie2102-mini-project-overview.svg" width="100%" alt="ie2102-mini-project architecture overview"/>
 
-**Engineering focus:** TCP sockets · Client-server communication · Iterative & concurrent servers · Process management · Signal handling
+**Engineering focus:** TCP sockets; client-server communication; iterative and concurrent servers; process management; signal handling.
 
-**Technology / tools:** C · TCP/IP · Socket programming
+[View repository](https://github.com/Sheha-75/ie2102-mini-project)
 
-[Open repository](https://github.com/Sheha-75/ie2102-mini-project)
+<hr/>
 
-<sub>Conceptual socket communication diagram; check the source for exact process and concurrency details.</sub>
+### 11 · VendixOrderDemo
 
-</details>
+<sub>FRONTEND DEVELOPMENT</sub>
 
-<details>
-<summary><strong>11. VendixOrderDemo</strong> — FRONTEND DEVELOPMENT</summary>
-
-<p><strong>Frontend development demonstration</strong></p>
+**Frontend development demonstration**
 
 A public frontend development project. The repository screenshot identifies CSS as its primary language.
 
-<img src="assets/VendixOrderDemo-overview.svg" width="100%" alt="VendixOrderDemo project overview"/>
+<img src="assets/VendixOrderDemo-overview.svg" width="100%" alt="VendixOrderDemo architecture overview"/>
 
-**Engineering focus:** Frontend implementation · UI styling · Web presentation
+**Engineering focus:** Frontend implementation; UI styling; web presentation.
 
-**Technology / tools:** CSS
+[View repository](https://github.com/Sheha-75/VendixOrderDemo)
 
-[Open repository](https://github.com/Sheha-75/VendixOrderDemo)
+<hr/>
 
-<sub>Minimal project overview because detailed functionality was not visible in the supplied repository screenshots.</sub>
+## 04 / TECHNICAL TOOLKIT
 
-</details>
+### Programming & application development
 
-## 05 / TECHNICAL EXPERTISE
+![Python](https://img.shields.io/badge/Python-7F1D1D?style=flat-square&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-7F1D1D?style=flat-square&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-7F1D1D?style=flat-square&logo=javascript&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-7F1D1D?style=flat-square&logo=typescript&logoColor=white)
 
-### Programming & development
+![React](https://img.shields.io/badge/React-7F1D1D?style=flat-square&logo=react&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring_Boot-7F1D1D?style=flat-square&logo=springboot&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-7F1D1D?style=flat-square&logo=fastapi&logoColor=white)
 
-![Python](https://img.shields.io/badge/Python-7F1D1D?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-7F1D1D?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-7F1D1D?style=flat-square&logo=javascript&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-7F1D1D?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-7F1D1D?style=flat-square&logo=react&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-7F1D1D?style=flat-square&logo=springboot&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-7F1D1D?style=flat-square&logo=fastapi&logoColor=white)
+### Data, infrastructure & security tools
 
-### Data, databases & infrastructure
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-7F1D1D?style=flat-square&logo=postgresql&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-7F1D1D?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-7F1D1D?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-7F1D1D?style=flat-square&logo=linux&logoColor=white)
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-7F1D1D?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-7F1D1D?style=flat-square&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-7F1D1D?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-7F1D1D?style=flat-square&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-7F1D1D?style=flat-square&logo=linux&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-7F1D1D?style=flat-square&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-7F1D1D?style=flat-square&logo=pandas&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-7F1D1D?style=flat-square&logo=wireshark&logoColor=white) ![Nmap](https://img.shields.io/badge/Nmap-7F1D1D?style=flat-square)
 
-### AI, data & security tools
-
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-7F1D1D?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-7F1D1D?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-7F1D1D?style=flat-square&logo=numpy&logoColor=white)
-![Wireshark](https://img.shields.io/badge/Wireshark-7F1D1D?style=flat-square&logo=wireshark&logoColor=white)
-![Nmap](https://img.shields.io/badge/Nmap-7F1D1D?style=flat-square)
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-7F1D1D?style=flat-square&logo=kalilinux&logoColor=white)
-
-## 06 / GOVERNANCE & SECURITY FRAMEWORKS
+## 05 / GOVERNANCE & SECURITY
 
 | Framework / discipline | Focus |
 |---|---|
@@ -293,53 +239,43 @@ A public frontend development project. The repository screenshot identifies CSS 
 | Digital forensics | Evidence preservation and investigation |
 | AI governance | Responsible and secure AI systems |
 
-## 07 / GITHUB ANALYTICS
+## 06 / GITHUB ACTIVITY
 
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=Sheha-75&show_icons=true&hide_border=true&bg_color=10090B&title_color=F87171&icon_color=DC2626&text_color=E5DADA" width="49%" alt="GitHub statistics"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sheha-75&layout=compact&hide_border=true&bg_color=10090B&title_color=F87171&text_color=E5DADA" width="49%" alt="Most used languages"/>
 
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Sheha-75&hide_border=true&background=10090B&ring=991B1B&fire=DC2626&currStreakLabel=F87171&sideLabels=E5DADA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" width="85%" alt="Contribution streak"/>
+<img src="https://streak-stats.demolab.com?user=Sheha-75&hide_border=true&background=10090B&ring=991B1B&fire=DC2626&currStreakLabel=F87171&sideLabels=E5DADA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" width="85%" alt="GitHub contribution streak"/>
 
 </div>
 
-## 08 / CURRENT ENGINEERING FOCUS
+## 07 / CURRENT FOCUS
 
-- Developing practical cybersecurity and GRC solutions.
-- Exploring AI governance and enterprise risk management.
-- Advancing digital forensics and incident response.
-- Strengthening secure application architecture.
-- Exploring cloud security and DevSecOps.
+- Advancing practical cybersecurity engineering and GRC expertise.
+- Exploring AI governance, AI risk and enterprise security.
+- Developing digital forensics and incident response capabilities.
+- Strengthening secure application architecture and DevSecOps practices.
 
-## 09 / CONNECT
+## 08 / CONNECT
 
 <div align="center">
 
-**Interested in collaboration, technical discussions and opportunities across cybersecurity, AI and GRC.**
+**Open to technical collaboration, knowledge sharing and opportunities across cybersecurity, AI and GRC.**
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT%20WITH%20ME-8B1E2D?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shehani-lakshika-chandrakumar-a614a0341/)
-[![GitHub](https://img.shields.io/badge/GITHUB-EXPLORE%20MY%20WORK-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sheha-75)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-7F1D2D?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shehani-lakshika-chandrakumar-a614a0341/)
+[![GitHub](https://img.shields.io/badge/GitHub-Explore_my_work-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sheha-75)
 
 **SECURING TECHNOLOGY · ENGINEERING INTELLIGENCE · BUILDING DIGITAL TRUST**
 
 </div>
 
-
----
-
-## 10 / CONTRIBUTION ACTIVITY
+## 09 / CONTRIBUTION ACTIVITY
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/Sheha-75/Sheha-75/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/Sheha-75/Sheha-75/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub contribution animation"
-      src="https://raw.githubusercontent.com/Sheha-75/Sheha-75/output/github-contribution-grid-snake.svg"
-      width="100%">
-  </picture>
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sheha-75/Sheha-75/output/github-contribution-grid-snake-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sheha-75/Sheha-75/output/github-contribution-grid-snake.svg">
+<img alt="GitHub contribution animation" src="https://raw.githubusercontent.com/Sheha-75/Sheha-75/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
 </div>
