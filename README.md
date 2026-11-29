@@ -1,375 +1,328 @@
- <div align="center">
-
-<!-- HERO BANNER -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:080808,35:26080C,70:64151F,100:991B1B&text=SHEHANI%20CHANDRAKUMAR&fontColor=FFFFFF&fontSize=38&fontAlignY=40&desc=CYBERSECURITY%20%7C%20AI%20%7C%20GOVERNANCE%20%26%20RISK&descSize=15&descAlignY=62&animation=twinkling" width="100%" alt="Shehani Chandrakumar"/>
-
-<a href="https://readme-typing-svg.demolab.com">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=F87171&center=true&vCenter=true&width=750&lines=Cybersecurity+Engineering;Artificial+Intelligence+%26+Machine+Learning;Governance%2C+Risk+%26+Compliance;Engineering+Trustworthy+Digital+Systems" alt="Professional typing animation"/>
-</a>
-
-<br/>
-
-<a href="https://github.com/Sheha-75">
-<img src="https://img.shields.io/badge/GITHUB-PORTFOLIO-18181B?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/shehani-lakshika-chandrakumar-a614a0341/">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-7F1D2D?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/Sheha-75">
-<img src="https://komarev.com/ghpvc/?username=Sheha-75&style=for-the-badge&color=991B1B&label=PROFILE+VISITORS"/>
-</a>
-
-</div>
-
----
-
 <div align="center">
 
-### ENGINEERING SECURE SYSTEMS. BUILDING INTELLIGENT SOLUTIONS.
+<img src="assets/profile-hero.svg" width="100%" alt="Shehani Chandrakumar — Cybersecurity, AI and GRC"/>
 
-`CYBERSECURITY` &nbsp; / &nbsp; `ARTIFICIAL INTELLIGENCE` &nbsp; / &nbsp; `GOVERNANCE`
+<a href="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=F87171&center=true&vCenter=true&width=760&lines=Cybersecurity+Engineering;Artificial+Intelligence+%26+Machine+Learning;Governance%2C+Risk+%26+Compliance;Building+Trustworthy+Digital+Systems">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=F87171&center=true&vCenter=true&width=760&lines=Cybersecurity+Engineering;Artificial+Intelligence+%26+Machine+Learning;Governance%2C+Risk+%26+Compliance;Building+Trustworthy+Digital+Systems" alt="Animated professional roles"/>
+</a>
+
+[![GitHub](https://img.shields.io/badge/GITHUB-PORTFOLIO-18181B?style=for-the-badge&logo=github)](https://github.com/Sheha-75)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-7F1D2D?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/shehani-lakshika-chandrakumar-a614a0341/)
+[![Profile views](https://komarev.com/ghpvc/?username=Sheha-75&style=for-the-badge&color=991B1B&label=PROFILE+VISITORS)](https://github.com/Sheha-75)
+
+**CYBERSECURITY ENGINEERING · ARTIFICIAL INTELLIGENCE · GOVERNANCE, RISK & COMPLIANCE**
 
 </div>
 
-## 01 — ABOUT ME
-
-I'm **Shehani Chandrakumar**, a Cybersecurity undergraduate pursuing a BSc (Hons) in Information Technology at the **Sri Lanka Institute of Information Technology (SLIIT)**.
-
-I am interested in the intersection of cybersecurity engineering, artificial intelligence, information security governance and secure software development.
-
-My work focuses on exploring and building practical technology solutions that address real-world security, operational and enterprise challenges.
-
-I believe effective engineering combines technical depth, architectural discipline, security-by-design principles and responsible technology development.
-
-### Professional Interests
-
-- **Cybersecurity Engineering** — Network Security, Threat Detection, Digital Forensics and Incident Response.
-- **Artificial Intelligence** — Machine Learning, AI-Powered Security, Intelligent Automation and AI Governance.
-- **Governance, Risk & Compliance** — ISO/IEC 27001, NIST Cybersecurity Framework, Security Risk Assessment and Compliance.
-- **Software Engineering** — Secure Backend Development, API Security, Database Architecture and DevSecOps.
-
 ---
 
-## 02 — WHAT I DO
+## 01 / ABOUT ME
 
-<table>
-<tr>
-<td width="50%" valign="top">
+I'm **Shehani Chandrakumar**, an undergraduate pursuing a BSc (Hons) in Information Technology, specializing in Cyber Security at the **Sri Lanka Institute of Information Technology (SLIIT)**.
 
-<h3>01 / CYBERSECURITY ENGINEERING</h3>
+My interests sit at the intersection of cybersecurity engineering, artificial intelligence, information security governance and secure software development. I enjoy turning technical concepts into practical systems and documenting the engineering decisions behind them.
 
-Building practical security solutions and exploring defensive security technologies.
+### Professional interests
 
-- Network Security & Monitoring
-- Threat Detection & Analysis
-- Digital Forensics & Incident Response
-- Security Assessment
-- Security Architecture
+- **Cybersecurity:** network security, threat analysis, digital forensics and incident response.
+- **AI & machine learning:** intelligent security, predictive analytics and responsible AI.
+- **GRC:** ISO/IEC 27001, NIST Cybersecurity Framework, risk assessment and compliance.
+- **Software engineering:** secure backend development, API design, databases and DevSecOps.
 
-</td>
-<td width="50%" valign="top">
+## 02 / WHAT I DO
 
-<h3>02 / ARTIFICIAL INTELLIGENCE</h3>
+| Capability | Focus |
+|---|---|
+| **Cybersecurity engineering** | Network analysis, threat detection, DFIR and security assessment |
+| **AI & intelligent systems** | Machine learning, AI-assisted analysis and automation |
+| **Governance, risk & compliance** | Security risk, ISO/IEC 27001, NIST CSF and governance |
+| **Software engineering** | Java, Python, Spring Boot, FastAPI, React and PostgreSQL |
 
-Exploring intelligent systems and applying AI to practical engineering problems.
+## 03 / FEATURED ENGINEERING PROJECTS
 
-- Machine Learning
-- AI-Powered Security
-- Predictive Analytics
-- Generative AI
-- Intelligent Automation
+The project diagrams below are portfolio-level overviews. For projects where the full source architecture has not been inspected, they are intentionally labelled conceptual rather than presented as verified implementation diagrams.
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<details>
+<summary><strong>01. SentinelAIGov</strong> — AI GOVERNANCE / GRC</summary>
 
-<h3>03 / GOVERNANCE, RISK & COMPLIANCE</h3>
+<p><strong>AI Risk Assessment · Shadow AI Detection · Governance</strong></p>
 
-Exploring information security governance and enterprise risk management.
+An AI governance platform focused on AI-related risk assessment, Shadow AI detection and enterprise governance.
 
-- ISO/IEC 27001
-- NIST Cybersecurity Framework
-- Security Risk Assessment
-- Compliance Monitoring
-- Security Documentation
+<img src="assets/SentinelAIGov-overview.svg" width="100%" alt="SentinelAIGov project overview"/>
 
-</td>
-<td width="50%" valign="top">
+**Engineering focus:** AI risk assessment · Shadow AI detection · AI governance · Enterprise risk management
 
-<h3>04 / SOFTWARE ENGINEERING</h3>
+**Technology / tools:** Python · FastAPI · AI / ML · Governance
 
-Developing practical applications with an emphasis on architecture and security.
+[Open repository](https://github.com/Sheha-75/SentinelAIGov)
 
-- Backend Development
-- REST API Engineering
-- Database Architecture
-- Full-Stack Development
-- DevSecOps Fundamentals
+<sub>Architecture illustration is a conceptual portfolio view; confirm each component against the current source before treating it as an implementation diagram.</sub>
 
-</td>
-</tr>
-</table>
+</details>
 
----
+<details>
+<summary><strong>02. CARE — Cyber Attack Reconstruction Engine</strong> — DIGITAL FORENSICS / DFIR</summary>
 
-## 03 — FEATURED ENGINEERING PROJECTS
+<p><strong>AI-assisted Digital Forensics & Incident Response</strong></p>
 
-<div align="center">
-<img src="https://img.shields.io/badge/PORTFOLIO-ENGINEERING%20SHOWCASE-64151F?style=for-the-badge"/>
-</div>
+A DFIR platform designed to reconstruct cyber incidents from forensic evidence, correlate security events, generate attack timelines and support investigations.
 
-### 01. SentinelAIGov
+<img src="assets/CARE---Cyber-Attack-Reconstruction-Engine-overview.svg" width="100%" alt="CARE — Cyber Attack Reconstruction Engine project overview"/>
 
-**AI Risk Assessment · Shadow AI Detection · AI Governance**
+**Engineering focus:** Evidence preservation · Chain of custody · Event correlation · Incident timelines · MITRE ATT&CK mapping
 
-An AI governance and enterprise risk platform focused on identifying AI-related risks, detecting Shadow AI usage and supporting responsible enterprise AI adoption.
+**Technology / tools:** Java 21 · Spring Boot · Spring Security · PostgreSQL · Python · React · TypeScript
 
-**Engineering Focus**
+[Open repository](https://github.com/Sheha-75/CARE---Cyber-Attack-Reconstruction-Engine)
 
-- AI Risk Assessment
-- Shadow AI Detection
-- AI Governance
-- Enterprise Risk Management
-- Information Security
+<sub>Architecture illustration is a conceptual portfolio view based on the project description; verify the implemented modules in the repository.</sub>
 
-[![Repository](https://img.shields.io/badge/VIEW%20SOURCE-991B1B?style=for-the-badge&logo=github)](https://github.com/Sheha-75/SentinelAIGov)
+</details>
 
----
+<details>
+<summary><strong>03. UrbanFlow AI</strong> — MACHINE LEARNING / MOBILITY</summary>
 
-### 02. CARE — Cyber Attack Reconstruction Engine
+<p><strong>Urban Mobility Analytics & Predictive Operations</strong></p>
 
-**AI-Assisted Digital Forensics & Incident Response**
+A two-person SLIIT Codefest Datathon 2026 project processing approximately 48.6 million taxi-trip records across 265 taxi zones for mobility analytics and prediction.
 
-An AI-powered DFIR platform designed to reconstruct cyber attacks from forensic evidence, correlate security events, generate attack timelines and support forensic investigations.
+<img src="assets/UrbanFlow_AI-overview.svg" width="100%" alt="UrbanFlow AI project overview"/>
 
-**Engineering Focus**
+**Engineering focus:** Large-scale trip data quality · Gradient Boosting regression · Fare estimation · Trip-duration forecasting · Zone-level demand insights
 
-- Digital Forensic Investigation
-- Evidence Preservation
-- Chain of Custody
-- Incident Reconstruction
-- MITRE ATT&CK Mapping
+**Technology / tools:** Python · Pandas · PyArrow · Scikit-learn · FastAPI · React · TypeScript · Leaflet
 
-**Technology:** Java 21 · Spring Boot · Spring Security · PostgreSQL · Python · React · TypeScript
+[Open repository](https://github.com/Sheha-75/UrbanFlow_AI)
 
-[![Repository](https://img.shields.io/badge/VIEW%20SOURCE-991B1B?style=for-the-badge&logo=github)](https://github.com/Sheha-75/CARE---Cyber-Attack-Reconstruction-Engine)
+<sub>The diagram summarizes the pipeline described in the portfolio screenshots; validate model and service details against source.</sub>
 
----
+</details>
 
-### 03. UrbanFlow AI
+<details>
+<summary><strong>04. Last-Commit</strong> — FINANCIAL TECHNOLOGY / AI</summary>
 
-**Urban Mobility Analytics & Predictive Operations**
-
-A collaborative machine-learning project developed for SLIIT Codefest Datathon 2026.
-
-Processes approximately 48.6 million taxi-trip records across 265 taxi zones through a data-quality and machine-learning pipeline.
-
-**Engineering Focus**
-
-- Large-Scale Data Processing
-- Data Quality Engineering
-- Gradient Boosting Regression
-- Fare Estimation
-- Trip-Duration Forecasting
-- Interactive Analytics
-
-**Technology:** Python · Pandas · PyArrow · Scikit-learn · FastAPI · React · TypeScript · Leaflet
-
-[![Repository](https://img.shields.io/badge/VIEW%20SOURCE-991B1B?style=for-the-badge&logo=github)](https://github.com/Sheha-75/UrbanFlow_AI)
-
----
-
-### 04. Last-Commit
-
-**AI-Powered Financial Fraud Detection & Cybersecurity Monitoring**
+<p><strong>AI-powered financial fraud detection & cybersecurity monitoring</strong></p>
 
 A financial technology and cybersecurity project developed for SLIIT Mini Hackathon 2026.
 
-**Engineering Focus**
+<img src="assets/Last-Commit-overview.svg" width="100%" alt="Last-Commit project overview"/>
 
-- Financial Fraud Detection
-- AI-Based Security Monitoring
-- Financial Technology
-- Security Analytics
+**Engineering focus:** Financial fraud detection · AI-based monitoring · Financial technology · Security analytics
 
-[![Repository](https://img.shields.io/badge/VIEW%20SOURCE-991B1B?style=for-the-badge&logo=github)](https://github.com/Sheha-75/Last-Commit)
+**Technology / tools:** TypeScript (repository language shown) · AI / fraud analytics
 
----
+[Open repository](https://github.com/Sheha-75/Last-Commit)
 
-### 05. IE3142 — DevSecOps Project
+<sub>High-level concept diagram only. Add the exact models, data sources and services after checking the repository.</sub>
 
-**Building and Securing a DevSecOps Pipeline**
+</details>
 
-An academic engineering project focused on developing and securing a DevSecOps pipeline.
+<details>
+<summary><strong>05. sentinel-financial</strong> — FINANCIAL TECHNOLOGY / FULL STACK</summary>
 
-**Engineering Focus**
+<p><strong>Enterprise financial technology platform</strong></p>
 
-- DevSecOps
-- Secure Development Practices
-- Pipeline Engineering
-- Application Security
+A financial technology frontend built with React, TypeScript, Vite, Tailwind CSS, Framer Motion and Recharts.
 
-[![Repository](https://img.shields.io/badge/VIEW%20SOURCE-991B1B?style=for-the-badge&logo=github)](https://github.com/Sheha-75/IE3142-DevSecOps-Project)
+<img src="assets/sentinel-financial-overview.svg" width="100%" alt="sentinel-financial project overview"/>
 
----
+**Engineering focus:** Frontend engineering · Financial technology UI · Interactive visualization · Responsive interfaces
 
-### 06. AI-Cybersecurity-System
+**Technology / tools:** React · TypeScript · Vite · Tailwind CSS · Framer Motion · Recharts
 
-**AI-Based Authentication & Cybersecurity Attack Simulations**
+[Open repository](https://github.com/Sheha-75/sentinel-financial)
+
+<sub>UI-level conceptual diagram; add backend and data-flow details only if they exist in the repository.</sub>
+
+</details>
+
+<details>
+<summary><strong>06. IE3142 — DevSecOps Project</strong> — DEVSECOPS / SOFTWARE SECURITY</summary>
+
+<p><strong>Building and securing a DevSecOps pipeline</strong></p>
+
+An academic project focused on building and securing a DevSecOps pipeline.
+
+<img src="assets/IE3142-DevSecOps-Project-overview.svg" width="100%" alt="IE3142 — DevSecOps Project project overview"/>
+
+**Engineering focus:** Secure development practices · Pipeline engineering · Application security · DevSecOps
+
+**Technology / tools:** JavaScript (repository language shown) · DevSecOps
+
+[Open repository](https://github.com/Sheha-75/IE3142-DevSecOps-Project)
+
+<sub>Generic DevSecOps lifecycle illustration; replace stages with the exact tools and jobs used in your pipeline.</sub>
+
+</details>
+
+## 04 / ADDITIONAL PROJECTS
+
+<details>
+<summary><strong>07. OIBSIP</strong> — CYBERSECURITY / PRACTICAL LABS</summary>
+
+<p><strong>Cybersecurity internship practical projects</strong></p>
+
+A collection of practical cybersecurity projects completed under the Oasis Infobyte Security Analyst Internship Program.
+
+<img src="assets/OIBSIP-overview.svg" width="100%" alt="OIBSIP project overview"/>
+
+**Engineering focus:** Network scanning · Vulnerability assessment · Traffic analysis · Security documentation
+
+**Technology / tools:** Python · Security tools
+
+[Open repository](https://github.com/Sheha-75/OIBSIP)
+
+<sub>Portfolio-level workflow summary; list individual internship tasks and tools after verifying repository contents.</sub>
+
+</details>
+
+<details>
+<summary><strong>08. AI-Cybersecurity-System</strong> — AI / AUTHENTICATION</summary>
+
+<p><strong>AI-based authentication & cybersecurity attack simulations</strong></p>
 
 An AI-based authentication project exploring intelligent security mechanisms and cybersecurity attack simulations.
 
-**Engineering Focus**
+<img src="assets/AI-Cybersecurity-System-overview.svg" width="100%" alt="AI-Cybersecurity-System project overview"/>
 
-- AI-Based Authentication
-- Intelligent Security Mechanisms
-- Cybersecurity Simulations
+**Engineering focus:** AI-based authentication · Security mechanisms · Attack simulations · Intelligent security
 
-[![Repository](https://img.shields.io/badge/VIEW%20SOURCE-991B1B?style=for-the-badge&logo=github)](https://github.com/Sheha-75/AI-Cybersecurity-System)
+**Technology / tools:** Python
 
----
+[Open repository](https://github.com/Sheha-75/AI-Cybersecurity-System)
 
-## 04 — ADDITIONAL PROJECT PORTFOLIO
+<sub>Conceptual authentication flow; verify the implemented algorithm and evaluation approach before adding technical claims.</sub>
 
-A broader collection of practical cybersecurity, networking, software engineering and financial technology projects.
+</details>
 
-| Project | Domain | Repository |
-|---|---|---|
-| sentinel-financial | Financial Technology & Full-Stack Development | [Explore](https://github.com/Sheha-75/sentinel-financial) |
-| OIBSIP | Cybersecurity Internship Projects | [Explore](https://github.com/Sheha-75/OIBSIP) |
-| Network-Traffic-Analysis-Lab | Network Security & Traffic Analysis | [Explore](https://github.com/Sheha-75/Network-Traffic-Analysis-Lab) |
-| ie2102-mini-project | TCP Network Programming | [Explore](https://github.com/Sheha-75/ie2102-mini-project) |
-| VendixOrderDemo | Frontend Development | [Explore](https://github.com/Sheha-75/VendixOrderDemo) |
+<details>
+<summary><strong>09. Network-Traffic-Analysis-Lab</strong> — NETWORK SECURITY / ANALYSIS</summary>
 
----
+<p><strong>Network monitoring, packet analysis & host discovery</strong></p>
 
-## 05 — TECHNICAL EXPERTISE
+A practical network security lab focused on network monitoring, packet analysis, host discovery, service enumeration and attack-surface assessment.
 
-### Programming Languages
+<img src="assets/Network-Traffic-Analysis-Lab-overview.svg" width="100%" alt="Network-Traffic-Analysis-Lab project overview"/>
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,c" alt="Programming languages"/>
-</p>
+**Engineering focus:** Packet analysis · Host discovery · Service enumeration · Network monitoring
 
-### Backend & Frontend Engineering
+**Technology / tools:** Python · Wireshark · Nmap · Scapy · Matplotlib
 
-<p>
-<img src="https://skillicons.dev/icons?i=spring,react,nodejs,express,fastapi,vite" alt="Development frameworks"/>
-</p>
+[Open repository](https://github.com/Sheha-75/Network-Traffic-Analysis-Lab)
 
-### Databases & Infrastructure
+<sub>High-level lab workflow based on the repository description shown in the profile screenshots.</sub>
 
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,docker,git,github,linux" alt="Databases and infrastructure"/>
-</p>
+</details>
 
-### AI, Data & Security Technologies
+<details>
+<summary><strong>10. ie2102-mini-project</strong> — NETWORK PROGRAMMING</summary>
 
-<p>
-<img src="https://img.shields.io/badge/SCIKIT--LEARN-ML-7F1D1D?style=flat-square"/>
-<img src="https://img.shields.io/badge/PANDAS-DATA-7F1D1D?style=flat-square"/>
-<img src="https://img.shields.io/badge/NUMPY-COMPUTING-7F1D1D?style=flat-square"/>
-<img src="https://img.shields.io/badge/XGBOOST-ML-7F1D1D?style=flat-square"/>
-<img src="https://img.shields.io/badge/WIRESHARK-NETWORK%20ANALYSIS-7F1D1D?style=flat-square"/>
-<img src="https://img.shields.io/badge/NMAP-NETWORK%20DISCOVERY-7F1D1D?style=flat-square"/>
-<img src="https://img.shields.io/badge/KALI%20LINUX-SECURITY-7F1D1D?style=flat-square"/>
-</p>
+<p><strong>TCP client-server socket programming in C</strong></p>
 
----
+A TCP network programming mini-project demonstrating client-server communication, including iterative and concurrent server models.
 
-## 06 — GOVERNANCE & SECURITY FRAMEWORKS
+<img src="assets/ie2102-mini-project-overview.svg" width="100%" alt="ie2102-mini-project project overview"/>
 
-| Framework / Discipline | Focus Area |
+**Engineering focus:** TCP sockets · Client-server communication · Iterative & concurrent servers · Process management · Signal handling
+
+**Technology / tools:** C · TCP/IP · Socket programming
+
+[Open repository](https://github.com/Sheha-75/ie2102-mini-project)
+
+<sub>Conceptual socket communication diagram; check the source for exact process and concurrency details.</sub>
+
+</details>
+
+<details>
+<summary><strong>11. VendixOrderDemo</strong> — FRONTEND DEVELOPMENT</summary>
+
+<p><strong>Frontend development demonstration</strong></p>
+
+A public frontend development project. The repository screenshot identifies CSS as its primary language.
+
+<img src="assets/VendixOrderDemo-overview.svg" width="100%" alt="VendixOrderDemo project overview"/>
+
+**Engineering focus:** Frontend implementation · UI styling · Web presentation
+
+**Technology / tools:** CSS
+
+[Open repository](https://github.com/Sheha-75/VendixOrderDemo)
+
+<sub>Minimal project overview because detailed functionality was not visible in the supplied repository screenshots.</sub>
+
+</details>
+
+## 05 / TECHNICAL EXPERTISE
+
+### Programming & development
+
+![Python](https://img.shields.io/badge/Python-7F1D1D?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-7F1D1D?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-7F1D1D?style=flat-square&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-7F1D1D?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-7F1D1D?style=flat-square&logo=react&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-7F1D1D?style=flat-square&logo=springboot&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-7F1D1D?style=flat-square&logo=fastapi&logoColor=white)
+
+### Data, databases & infrastructure
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-7F1D1D?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-7F1D1D?style=flat-square&logo=mongodb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-7F1D1D?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-7F1D1D?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-7F1D1D?style=flat-square&logo=linux&logoColor=white)
+
+### AI, data & security tools
+
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-7F1D1D?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-7F1D1D?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-7F1D1D?style=flat-square&logo=numpy&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-7F1D1D?style=flat-square&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-7F1D1D?style=flat-square)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-7F1D1D?style=flat-square&logo=kalilinux&logoColor=white)
+
+## 06 / GOVERNANCE & SECURITY FRAMEWORKS
+
+| Framework / discipline | Focus |
 |---|---|
 | ISO/IEC 27001 | Information Security Management |
-| NIST Cybersecurity Framework | Cybersecurity Risk Management |
-| MITRE ATT&CK | Adversary Tactics & Techniques |
-| Security Risk Assessment | Risk Identification & Treatment |
-| Digital Forensics | Evidence Preservation & Investigation |
-| AI Governance | Responsible & Secure AI Systems |
+| NIST Cybersecurity Framework | Cybersecurity risk management |
+| MITRE ATT&CK | Adversary tactics and techniques |
+| Security risk assessment | Risk identification and treatment |
+| Digital forensics | Evidence preservation and investigation |
+| AI governance | Responsible and secure AI systems |
 
----
-
-## 07 — GITHUB ANALYTICS
+## 07 / GITHUB ANALYTICS
 
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=Sheha-75&show_icons=true&hide_border=true&bg_color=10090B&title_color=F87171&icon_color=DC2626&text_color=E5DADA" width="49%" alt="GitHub statistics"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sheha-75&layout=compact&hide_border=true&bg_color=10090B&title_color=F87171&text_color=E5DADA" width="49%" alt="Most used programming languages"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=Sheha-75&hide_border=true&background=10090B&ring=991B1B&fire=DC2626&currStreakLabel=F87171&sideLabels=E5DADA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" width="85%" alt="GitHub contribution streak"/>
-
-</div>
-
----
-
-## 08 — CURRENT ENGINEERING FOCUS
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**CYBERSECURITY**
-
-- Security Engineering
-- Digital Forensics
-- Incident Response
-- Network Security
-
-</td>
-<td width="50%" valign="top">
-
-**AI & GOVERNANCE**
-
-- AI Security
-- AI Governance
-- Risk Management
-- Intelligent Automation
-
-</td>
-</tr>
-</table>
-
----
-
-## 09 — CONTRIBUTION ACTIVITY
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/CONTRIBUTION%20GRAPH-AUTOMATED%20WORKFLOW%20SETUP%20REQUIRED-64151F?style=for-the-badge" alt="Contribution graph setup status"/>
-
-</div>
-
-*Contribution visualization will be enabled through a GitHub Actions-generated SVG after the profile workflow is configured.*
-
----
-
-## 10 — CONNECT & COLLABORATE
-
-<div align="center">
-
-### LET'S BUILD SECURE AND INTELLIGENT TECHNOLOGY.
-
-Interested in meaningful technical collaborations, professional networking and opportunities in cybersecurity, artificial intelligence, information security and Governance, Risk & Compliance.
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sheha-75&layout=compact&hide_border=true&bg_color=10090B&title_color=F87171&text_color=E5DADA" width="49%" alt="Most used languages"/>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/shehani-lakshika-chandrakumar-a614a0341/">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT%20WITH%20ME-8B1E2D?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+<img src="https://streak-stats.demolab.com?user=Sheha-75&hide_border=true&background=10090B&ring=991B1B&fire=DC2626&currStreakLabel=F87171&sideLabels=E5DADA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=9CA3AF" width="85%" alt="Contribution streak"/>
 
-<a href="https://github.com/Sheha-75">
-<img src="https://img.shields.io/badge/GITHUB-EXPLORE%20MY%20WORK-18181B?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+</div>
 
-<br/><br/>
+## 08 / CURRENT ENGINEERING FOCUS
 
-**SECURING TECHNOLOGY. ENGINEERING INTELLIGENCE. BUILDING DIGITAL TRUST.**
+- Developing practical cybersecurity and GRC solutions.
+- Exploring AI governance and enterprise risk management.
+- Advancing digital forensics and incident response.
+- Strengthening secure application architecture.
+- Exploring cloud security and DevSecOps.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:991B1B,50:450A0A,100:050505&height=130&section=footer" width="100%" alt="Portfolio footer"/>
+## 09 / CONNECT
+
+<div align="center">
+
+**Interested in collaboration, technical discussions and opportunities across cybersecurity, AI and GRC.**
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT%20WITH%20ME-8B1E2D?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shehani-lakshika-chandrakumar-a614a0341/)
+[![GitHub](https://img.shields.io/badge/GITHUB-EXPLORE%20MY%20WORK-18181B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sheha-75)
+
+**SECURING TECHNOLOGY · ENGINEERING INTELLIGENCE · BUILDING DIGITAL TRUST**
 
 </div>
