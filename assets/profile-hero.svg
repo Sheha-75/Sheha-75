@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="620" viewBox="0 0 1920 620" role="img" aria-labelledby="title desc">
+<title id="title">Shehani Lakshika Chandrakumar — Cybersecurity, AI and GRC</title>
+<desc id="desc">Premium enterprise cybersecurity portfolio hero in charcoal and subtle crimson, featuring a secure laptop, shield, AI, governance and analytics symbols.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#090B10"/><stop offset=".52" stop-color="#110D12"/><stop offset="1" stop-color="#260F18"/>
+  </linearGradient>
+  <linearGradient id="crimson" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#E5A0A5"/><stop offset=".48" stop-color="#B94B5A"/><stop offset="1" stop-color="#7F1D2D"/>
+  </linearGradient>
+  <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#10141C"/><stop offset="1" stop-color="#310F1C"/>
+  </linearGradient>
+  <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#7F1D2D" stop-opacity="0"/><stop offset=".45" stop-color="#B94B5A" stop-opacity=".85"/><stop offset="1" stop-color="#E5A0A5" stop-opacity=".1"/>
+  </linearGradient>
+  <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse">
+    <path d="M38 0H0V38" fill="none" stroke="#D3A0A5" stroke-opacity=".055" stroke-width="1"/>
+  </pattern>
+  <pattern id="dots" width="13" height="13" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="1.6" fill="#C98A92" opacity=".32"/>
+  </pattern>
+  <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="8" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="18"/>
+  </filter>
+</defs>
+
+<!-- Background -->
+<rect width="1920" height="620" rx="24" fill="url(#bg)"/>
+<rect width="1920" height="620" rx="24" fill="url(#grid)" opacity=".68"/>
+<path d="M1000 0H1920V620H890C1110 550 1190 440 1420 425C1640 410 1770 520 1920 285V0Z" fill="#5A1728" opacity=".12"/>
+<path d="M1000 30C1190 0 1330 65 1510 40S1800 30 1920 85V340C1720 430 1640 350 1470 360S1170 430 1000 360Z" fill="url(#dots)" opacity=".75"/>
+
+<!-- Left identity -->
+<rect x="92" y="74" width="6" height="40" rx="3" fill="url(#crimson)"/>
+<text x="128" y="103" fill="#F0E8E9" font-family="Arial,sans-serif" font-size="22" letter-spacing="5.2">CYBERSECURITY  |  AI  |  GOVERNANCE, RISK &amp; COMPLIANCE</text>
+
+<text x="100" y="225" fill="#F8F6F6" font-family="Arial,sans-serif" font-size="82" font-weight="800" letter-spacing="1.2">SHEHANI LAKSHIKA</text>
+<text x="100" y="315" fill="#D88991" font-family="Arial,sans-serif" font-size="82" font-weight="800" letter-spacing="1.2">CHANDRAKUMAR</text>
+<rect x="104" y="348" width="138" height="6" rx="3" fill="url(#crimson)"/>
+<text x="104" y="408" fill="#F2E8EA" font-family="Arial,sans-serif" font-size="28" font-weight="700" letter-spacing="4.5">SECURITY ENGINEER  |  AI &amp; GRC ENTHUSIAST</text>
+<text x="104" y="466" fill="#D6C9CC" font-family="Arial,sans-serif" font-size="27">BSc (Hons) in Information Technology — Cyber Security  |  SLIIT</text>
+
+<!-- Subtle technical metadata -->
+<g font-family="monospace" font-size="14" letter-spacing="2.1" fill="#CBAEB3" opacity=".9">
+  <text x="105" y="545">SECURE SYSTEMS</text><circle cx="275" cy="540" r="3" fill="#A33B46"/>
+  <text x="295" y="545">INTELLIGENT DEFENCE</text><circle cx="505" cy="540" r="3" fill="#A33B46"/>
+  <text x="525" y="545">TRUSTED GOVERNANCE</text>
+</g>
+
+<!-- Right-side world map / network -->
+<g opacity=".26" fill="#7C6870">
+  <path d="M1080 110l44-31 42 8 22 25-20 18-8 30-32 10-16 35-31-12-9-35-32-10z"/>
+  <path d="M1225 65l38-21 38 10 12 26-23 17-38-7-22 12-22-14z"/>
+  <path d="M1515 92l36-22 51 10 21 25-16 24-42 1-24 27-33-11-13-29z"/>
+  <path d="M1655 158l44-18 56 19 22 32-31 22-46-9-27 21-31-25z"/>
+  <path d="M1395 350l28-25 44 11 18 35-22 28-42-6-25-19z"/>
+</g>
+
+<!-- Orbital connection paths -->
+<g fill="none" stroke="#A33B46" stroke-width="2.4" opacity=".8">
+  <path d="M1270 252C1270 130 1380 80 1490 85C1630 90 1710 175 1710 275C1710 370 1610 438 1490 438C1360 438 1265 370 1270 252Z"/>
+  <path d="M1315 200L1450 115M1630 175L1690 230M1300 330L1400 420M1635 365L1690 305"/>
+</g>
+
+<!-- Floating icon cards -->
+<g stroke="#C77B84" stroke-width="2" fill="#1B1118">
+  <rect x="1430" y="58" width="112" height="96" rx="22"/>
+  <rect x="1248" y="164" width="112" height="92" rx="22"/>
+  <rect x="1635" y="160" width="112" height="92" rx="22"/>
+  <rect x="1205" y="302" width="112" height="92" rx="22"/>
+  <rect x="1678" y="300" width="112" height="92" rx="22"/>
+</g>
+<g fill="none" stroke="#F0DADD" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+  <!-- AI chip -->
+  <rect x="1465" y="85" width="42" height="42" rx="7"/>
+  <path d="M1474 77v8M1485 77v8M1496 77v8M1507 77v8M1474 127v8M1485 127v8M1496 127v8M1507 127v8M1457 94h8M1457 105h8M1457 116h8M1507 94h8M1507 105h8M1507 116h8"/>
+  <text x="1470" y="114" fill="#F0DADD" stroke="none" font-family="Arial,sans-serif" font-size="23" font-weight="700">AI</text>
+  <!-- Shield -->
+  <path d="M1304 184l25 9v20c0 18-12 29-25 37-14-8-25-19-25-37v-20z"/>
+  <path d="M1292 212l9 9 17-19"/>
+  <!-- Analytics -->
+  <path d="M1660 225v-38M1678 225v-24M1696 225v-42M1655 226h54M1658 193l19-10 17 2 19-18"/>
+  <path d="M1700 167h13v13"/>
+  <!-- Governance building -->
+  <path d="M1230 337h62M1236 333l25-17 25 17zM1240 343v25M1253 343v25M1266 343v25M1279 343v25M1234 371h54"/>
+  <!-- Checklist -->
+  <path d="M1706 321h39v51h-39zM1717 334h18M1717 346h18M1717 358h10"/>
+  <path d="M1730 365l7 7 15-17"/>
+</g>
+
+<!-- Laptop shadow and device -->
+<ellipse cx="1500" cy="495" rx="245" ry="28" fill="#000000" opacity=".55" filter="url(#shadow)"/>
+<g>
+  <path d="M1374 250Q1378 239 1391 236L1604 204Q1619 202 1617 217L1595 424Q1594 436 1581 438L1347 425Q1334 424 1337 411Z" fill="#A6A3A8" stroke="#E3C8CC" stroke-width="3"/>
+  <path d="M1387 249L1602 218L1584 411L1355 402Z" fill="url(#screen)" stroke="#E9B6BE" stroke-width="3"/>
+  <path d="M1399 265L1588 238L1573 397L1369 388Z" fill="#110C13"/>
+  <g opacity=".48" stroke="#9B3949" stroke-width="2">
+    <path d="M1383 286H1583M1379 301H1580M1377 316H1578M1374 331H1576M1372 346H1574M1370 361H1572"/>
+    <path d="M1400 272l35 0M1400 281l65 0M1400 295l46 0M1400 310l77 0M1400 325l55 0"/>
+  </g>
+  <!-- Central security shield -->
+  <path d="M1478 267L1530 286V329C1530 368 1507 389 1478 403C1448 389 1425 368 1425 329V286Z" fill="#571A2A" stroke="#E6A0AA" stroke-width="5" filter="url(#softGlow)"/>
+  <path d="M1478 282L1515 296V329C1515 357 1500 375 1478 388C1455 375 1440 357 1440 329V296Z" fill="#A33B46" fill-opacity=".3" stroke="#F4C9CF" stroke-width="2"/>
+  <rect x="1465" y="326" width="27" height="25" rx="6" fill="#F7E7E9"/>
+  <path d="M1470 326v-10a9 9 0 0118 0v10" fill="none" stroke="#F7E7E9" stroke-width="6"/>
+  <circle cx="1478.5" cy="338" r="3.5" fill="#7F1D2D"/>
+  <path d="M1478.5 341v5" stroke="#7F1D2D" stroke-width="3"/>
+  <!-- Laptop base -->
+  <path d="M1337 425L1595 438L1650 465Q1657 470 1644 474L1385 493Q1375 494 1365 488L1274 453Q1263 447 1278 444Z" fill="#B7AAB0" stroke="#E4C8CD" stroke-width="3"/>
+  <path d="M1375 438L1585 449L1558 465L1320 455Z" fill="#30232B" stroke="#C58B94" stroke-width="2"/>
+  <path d="M1410 458L1515 463" stroke="#D8B9BE" stroke-width="3" opacity=".6"/>
+</g>
+
+<!-- Foreground energy wave -->
+<path d="M0 510C270 570 520 558 760 505C1010 450 1120 424 1300 455C1510 490 1680 560 1920 380" fill="none" stroke="url(#wave)" stroke-width="3"/>
+<path d="M0 520C280 580 520 565 770 515C1020 465 1130 440 1310 470C1520 505 1710 565 1920 405" fill="none" stroke="#A33B46" stroke-opacity=".2" stroke-width="18" filter="url(#softGlow)"/>
+</svg>

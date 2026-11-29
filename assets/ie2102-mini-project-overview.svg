@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300" role="img">
+<title>ie2102-mini-project — project overview</title>
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#0B0D12"/><stop offset="1" stop-color="#171116"/></linearGradient><pattern id="p" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern></defs>
+<rect width="1100" height="300" rx="18" fill="url(#g)"/><rect width="1100" height="300" rx="18" fill="url(#p)"/>
+<text x="38" y="48" fill="#D3A0A5" font-family="monospace" font-size="13" letter-spacing="2">NETWORK PROGRAMMING</text>
+<text x="38" y="78" fill="#fff" font-family="Arial,sans-serif" font-size="22" font-weight="700">ie2102-mini-project</text>
+
+        <rect x="38" y="115" width="240" height="100" rx="12" fill="#151820" stroke="#7F1D2D" stroke-width="2"/>
+        <rect x="38" y="115" width="240" height="5" rx="2" fill="#A33B46"/>
+        <text x="158.0" y="158" text-anchor="middle" fill="#f8fafc" font-family="Arial,sans-serif" font-size="18" font-weight="700">Client process</text>
+        <text x="158.0" y="185" text-anchor="middle" fill="#D3A0A5" font-family="monospace" font-size="11">STAGE 01</text><path d="M280 165h18" stroke="#B96A73" stroke-width="3"/><path d="M290 158l8 7-8 7" fill="none" stroke="#B96A73" stroke-width="2"/>
+        <rect x="300" y="115" width="240" height="100" rx="12" fill="#151820" stroke="#87313D" stroke-width="2"/>
+        <rect x="300" y="115" width="240" height="5" rx="2" fill="#A33B46"/>
+        <text x="420.0" y="158" text-anchor="middle" fill="#f8fafc" font-family="Arial,sans-serif" font-size="18" font-weight="700">TCP socket</text>
+        <text x="420.0" y="185" text-anchor="middle" fill="#D3A0A5" font-family="monospace" font-size="11">STAGE 02</text><path d="M542 165h18" stroke="#B96A73" stroke-width="3"/><path d="M552 158l8 7-8 7" fill="none" stroke="#B96A73" stroke-width="2"/>
+        <rect x="562" y="115" width="240" height="100" rx="12" fill="#151820" stroke="#A33B46" stroke-width="2"/>
+        <rect x="562" y="115" width="240" height="5" rx="2" fill="#A33B46"/>
+        <text x="682.0" y="158" text-anchor="middle" fill="#f8fafc" font-family="Arial,sans-serif" font-size="18" font-weight="700">Server process</text>
+        <text x="682.0" y="185" text-anchor="middle" fill="#D3A0A5" font-family="monospace" font-size="11">STAGE 03</text><path d="M804 165h18" stroke="#B96A73" stroke-width="3"/><path d="M814 158l8 7-8 7" fill="none" stroke="#B96A73" stroke-width="2"/>
+        <rect x="824" y="115" width="240" height="100" rx="12" fill="#151820" stroke="#6D2632" stroke-width="2"/>
+        <rect x="824" y="115" width="240" height="5" rx="2" fill="#A33B46"/>
+        <text x="944.0" y="158" text-anchor="middle" fill="#f8fafc" font-family="Arial,sans-serif" font-size="18" font-weight="700">Response handling</text>
+        <text x="944.0" y="185" text-anchor="middle" fill="#D3A0A5" font-family="monospace" font-size="11">STAGE 04</text>
+<text x="38" y="260" fill="#9ca3af" font-family="monospace" font-size="12">CONCEPTUAL PROJECT OVERVIEW • VERIFY AGAINST CURRENT REPOSITORY SOURCE</text>
+</svg>
