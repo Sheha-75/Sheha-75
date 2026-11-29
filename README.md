@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-hero.svg" width="100%" alt="Shehani Lakshika Chandrakumar — Cybersecurity, AI and GRC"/>
+<img src="assets/profile-4b08dda7-de8e-4e2c-8444-c28009c8e0ce.svg" width="100%" alt="Shehani Lakshika Chandrakumar — Cybersecurity, AI and GRC"/>
 
 **CYBERSECURITY ENGINEERING · ARTIFICIAL INTELLIGENCE · GOVERNANCE, RISK & COMPLIANCE**
 
