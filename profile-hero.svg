@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Shehani Chandrakumar — Cybersecurity, AI and GRC</title>
+<desc id="desc">Dark crimson enterprise cybersecurity portfolio banner with a network topology motif.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#08090c"/><stop offset=".55" stop-color="#1b0b10"/><stop offset="1" stop-color="#4b101b"/></linearGradient>
+ <linearGradient id="accent"><stop stop-color="#fecaca"/><stop offset="1" stop-color="#dc2626"/></linearGradient>
+ <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#fca5a5" stroke-opacity=".07" stroke-width="1"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="360" rx="20" fill="url(#bg)"/><rect width="1200" height="360" rx="20" fill="url(#grid)"/>
+<path d="M780 0V360M0 305H1200" stroke="#ef4444" stroke-opacity=".25"/>
+<g fill="none" stroke="#f87171" stroke-opacity=".55" stroke-width="1.5">
+ <path d="M830 75L965 135L1100 65L1140 220L1000 285L835 225Z"/>
+ <path d="M965 135L1000 285M830 75L835 225M1100 65L1000 285M835 225L1140 220"/>
+ <path d="M965 135L1140 220"/>
+</g>
+<g fill="#fca5a5" filter="url(#glow)"><circle cx="830" cy="75" r="5"/><circle cx="965" cy="135" r="7"/><circle cx="1100" cy="65" r="5"/><circle cx="1140" cy="220" r="5"/><circle cx="1000" cy="285" r="6"/><circle cx="835" cy="225" r="4"/></g>
+<rect x="65" y="48" width="420" height="30" rx="15" fill="#7f1d1d" fill-opacity=".35" stroke="#f87171" stroke-opacity=".65"/>
+<text x="84" y="68" fill="#fecaca" font-family="monospace" font-size="13" letter-spacing="2">SECURITY ENGINEERING / PROFESSIONAL PORTFOLIO</text>
+<text x="65" y="157" fill="#fff" font-family="Arial,sans-serif" font-size="54" font-weight="700">SHEHANI</text>
+<text x="65" y="220" fill="url(#accent)" font-family="Arial,sans-serif" font-size="54" font-weight="700">CHANDRAKUMAR</text>
+<text x="68" y="265" fill="#f5d5d8" font-family="monospace" font-size="19" letter-spacing="2">CYBERSECURITY  /  AI  /  GRC</text>
+<path d="M68 291H650" stroke="#f87171" stroke-width="2" stroke-opacity=".8"/>
+<text x="68" y="324" fill="#d6aeb4" font-family="monospace" font-size="13" letter-spacing="2">BUILDING SECURE SYSTEMS. ENGINEERING DIGITAL TRUST.</text>
+</svg>
