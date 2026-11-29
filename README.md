@@ -1,10 +1,3 @@
-<p align="center">
-  <img
-    src="./assets/animated-background.svg"
-    alt="Animated cybersecurity background"
-    width="100%"
-  />
-</p>
 <div align="center">
 
 <img src="assets/profile-hero.png" width="100%" alt="Shehani Lakshika Chandrakumar — premium cybersecurity, AI and GRC portfolio banner"/>
@@ -20,6 +13,14 @@
 [![Profile views](https://komarev.com/ghpvc/?username=Sheha-75&style=for-the-badge&color=6D2632&label=PROFILE+VISITORS)](https://github.com/Sheha-75)
 
 </div>
+
+<p align="center">
+  <img
+    src="./assets/animated-background.svg"
+    alt="Animated cybersecurity circuit background"
+    width="100%"
+  />
+</p>
 
 ---
 
