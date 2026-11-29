@@ -14,14 +14,6 @@
 
 </div>
 
-<p align="center">
-  <img
-    src="./assets/animated-background.svg"
-    alt="Animated cybersecurity circuit background"
-    width="100%"
-  />
-</p>
-
 ---
 
 ## 01 / PROFILE
