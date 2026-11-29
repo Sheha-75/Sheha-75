@@ -1,3 +1,10 @@
+<p align="center">
+  <img
+    src="./assets/animated-background.svg"
+    alt="Animated cybersecurity background"
+    width="100%"
+  />
+</p>
 <div align="center">
 
 <img src="assets/profile-hero.png" width="100%" alt="Shehani Lakshika Chandrakumar — premium cybersecurity, AI and GRC portfolio banner"/>
