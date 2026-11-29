@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300" role="img">
+<title>AI-Cybersecurity-System — project overview</title>
+<defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#090b10"/><stop offset="1" stop-color="#1e0b11"/></linearGradient><pattern id="p" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#fff" stroke-opacity=".04"/></pattern></defs>
+<rect width="1100" height="300" rx="18" fill="url(#g)"/><rect width="1100" height="300" rx="18" fill="url(#p)"/>
+<text x="38" y="48" fill="#fca5a5" font-family="monospace" font-size="13" letter-spacing="2">AI / AUTHENTICATION</text>
+<text x="38" y="78" fill="#fff" font-family="Arial,sans-serif" font-size="22" font-weight="700">AI-Cybersecurity-System</text>
+
+        <rect x="38" y="115" width="240" height="100" rx="12" fill="#11151d" stroke="#991b1b" stroke-width="2"/>
+        <rect x="38" y="115" width="240" height="5" rx="2" fill="#ef4444"/>
+        <text x="158.0" y="158" text-anchor="middle" fill="#f8fafc" font-family="Arial,sans-serif" font-size="18" font-weight="700">Authentication input</text>
+        <text x="158.0" y="185" text-anchor="middle" fill="#fca5a5" font-family="monospace" font-size="11">STAGE 01</text><path d="M280 165h18" stroke="#f87171" stroke-width="3"/><path d="M290 158l8 7-8 7" fill="none" stroke="#f87171" stroke-width="2"/>
+        <rect x="300" y="115" width="240" height="100" rx="12" fill="#11151d" stroke="#b91c1c" stroke-width="2"/>
+        <rect x="300" y="115" width="240" height="5" rx="2" fill="#ef4444"/>
+        <text x="420.0" y="158" text-anchor="middle" fill="#f8fafc" font-family="Arial,sans-serif" font-size="18" font-weight="700">Behavior analysis</text>
+        <text x="420.0" y="185" text-anchor="middle" fill="#fca5a5" font-family="monospace" font-size="11">STAGE 02</text><path d="M542 165h18" stroke="#f87171" stroke-width="3"/><path d="M552 158l8 7-8 7" fill="none" stroke="#f87171" stroke-width="2"/>
+        <rect x="562" y="115" width="240" height="100" rx="12" fill="#11151d" stroke="#dc2626" stroke-width="2"/>
+        <rect x="562" y="115" width="240" height="5" rx="2" fill="#ef4444"/>
+        <text x="682.0" y="158" text-anchor="middle" fill="#f8fafc" font-family="Arial,sans-serif" font-size="18" font-weight="700">Decision layer</text>
+        <text x="682.0" y="185" text-anchor="middle" fill="#fca5a5" font-family="monospace" font-size="11">STAGE 03</text><path d="M804 165h18" stroke="#f87171" stroke-width="3"/><path d="M814 158l8 7-8 7" fill="none" stroke="#f87171" stroke-width="2"/>
+        <rect x="824" y="115" width="240" height="100" rx="12" fill="#11151d" stroke="#7f1d1d" stroke-width="2"/>
+        <rect x="824" y="115" width="240" height="5" rx="2" fill="#ef4444"/>
+        <text x="944.0" y="158" text-anchor="middle" fill="#f8fafc" font-family="Arial,sans-serif" font-size="18" font-weight="700">Access outcome</text>
+        <text x="944.0" y="185" text-anchor="middle" fill="#fca5a5" font-family="monospace" font-size="11">STAGE 04</text>
+<text x="38" y="260" fill="#9ca3af" font-family="monospace" font-size="12">CONCEPTUAL PROJECT OVERVIEW • VERIFY AGAINST CURRENT REPOSITORY SOURCE</text>
+</svg>
