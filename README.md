@@ -1,232 +1,180 @@
-<!--
-  GITHUB PROFILE README
-  Repository: Sheha-75/Sheha-75
-  Identity: Cybersecurity | AI | GRC
-  Theme: Dark | Purple | Cyan
--->
-
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:09090F,50:4C1D95,100:06B6D4&text=SHEHANI%20CHANDRAKUMAR&fontColor=FFFFFF&fontSize=38&fontAlignY=45&desc=CYBERSECURITY%20%7C%20AI%20%7C%20GRC&descAlignY=65&descSize=16&animation=fadeIn" width="100%" />
 
-### Building Secure Systems. Engineering Intelligent Solutions.
+### Cybersecurity Engineer | AI Enthusiast | GRC Explorer
 
-**Cybersecurity Engineer in Progress · AI Enthusiast · GRC Explorer**
+**Building Secure Systems · Engineering Intelligent Solutions · Advancing Digital Trust**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Sheha--75-181717?style=for-the-badge&logo=github)](https://github.com/Sheha-75)
-[![Cybersecurity](https://img.shields.io/badge/Focus-Cybersecurity-8B5CF6?style=for-the-badge)](https://github.com/Sheha-75)
-[![AI](https://img.shields.io/badge/Focus-Artificial%20Intelligence-06B6D4?style=for-the-badge)](https://github.com/Sheha-75)
-[![GRC](https://img.shields.io/badge/Focus-GRC-0D9488?style=for-the-badge)](https://github.com/Sheha-75)
+[![Cybersecurity](https://img.shields.io/badge/Cybersecurity-8B5CF6?style=for-the-badge)](https://github.com/Sheha-75)
+[![AI](https://img.shields.io/badge/Artificial%20Intelligence-06B6D4?style=for-the-badge)](https://github.com/Sheha-75)
+[![GRC](https://img.shields.io/badge/Governance%20%7C%20Risk%20%7C%20Compliance-0D9488?style=for-the-badge)](https://github.com/Sheha-75)
 
 </div>
 
 ---
 
-## 01 / ABOUT ME
+## 01. ABOUT ME
 
-I'm **Shehani Chandrakumar**, a Cybersecurity undergraduate pursuing a BSc (Hons) in Information Technology at the **Sri Lanka Institute of Information Technology (SLIIT)**.
+I'm **Shehani Chandrakumar**, a BSc (Hons) Information Technology undergraduate specializing in Cyber Security at the **Sri Lanka Institute of Information Technology (SLIIT)**.
 
-My interests lie at the intersection of cybersecurity, artificial intelligence and enterprise governance. I enjoy designing and developing technology solutions that address real-world security, operational and compliance challenges.
+My interests span cybersecurity engineering, artificial intelligence, information security governance and secure software development.
 
-My engineering interests include:
+I focus on transforming technical concepts into practical engineering solutions, particularly in security automation, AI-driven threat detection, digital forensics and enterprise governance.
 
-- **Cybersecurity Engineering:** Network security, threat detection, digital forensics and incident response.
-- **AI & Intelligent Systems:** Machine learning, AI-powered security, intelligent automation and AI governance.
-- **Governance, Risk & Compliance:** ISO/IEC 27001, NIST Cybersecurity Framework, risk assessment and compliance management.
-- **Secure Software Engineering:** Backend development, API security, database architecture and application security.
+### Professional Interests
 
-My goal is to contribute to building secure, resilient and trustworthy digital ecosystems.
+- 🛡️ Cybersecurity Engineering & Information Security
+- 🤖 Artificial Intelligence & Machine Learning
+- 📋 Governance, Risk & Compliance (GRC)
+- 🔍 Digital Forensics & Incident Response
+- ⚙️ Secure Software Engineering & DevSecOps
 
 ---
 
-## 02 / ENGINEERING DOMAINS
+## 02. WHAT I DO
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Domain | Areas of Focus |
+|---|---|
+| Cybersecurity | Network Security, Threat Analysis, DFIR, Security Assessment |
+| AI & ML | Machine Learning, AI Security, Predictive Analytics, Automation |
+| GRC | ISO 27001, NIST CSF, Risk Assessment, Compliance |
+| Engineering | Backend Development, REST APIs, Database Architecture |
+| Security Operations | Network Monitoring, Incident Analysis, Security Documentation |
 
-### 🛡️ Cybersecurity Engineering
+---
 
-- Network Security
-- Threat Detection & Analysis
-- Digital Forensics & Incident Response
-- Security Assessment
-- Incident Response
-- Security Architecture
+## 03. FEATURED ENGINEERING PROJECTS
 
-</td>
-<td width="50%" valign="top">
+### 01 / SentinelAIGov
+**AI Risk Assessment, Shadow AI Detection & Governance Platform**
 
-### 🧠 AI & Machine Learning
+An AI governance platform focused on identifying AI-related risks, Shadow AI detection and enterprise governance.
 
-- Machine Learning
-- AI-Powered Security
-- Predictive Analytics
-- Generative AI
+**Focus Areas**
+- AI Risk Assessment
+- Shadow AI Detection
 - AI Governance
-- Intelligent Automation
+- Enterprise Risk Management
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+[![Repository](https://img.shields.io/badge/Explore%20Project-SentinelAIGov-8B5CF6?style=for-the-badge&logo=github)](https://github.com/Sheha-75/SentinelAIGov)
 
-### 📋 Governance, Risk & Compliance
+### 02 / CARE
+**Cyber Attack Reconstruction Engine**
 
-- ISO/IEC 27001
-- NIST Cybersecurity Framework
-- Information Security Risk
-- Security Documentation
-- Compliance Monitoring
-- Audit Readiness
+An AI-powered Digital Forensics and Incident Response platform designed to reconstruct cyber attacks from forensic evidence, correlate security events, generate attack timelines and support investigations.
 
-</td>
-<td width="50%" valign="top">
+**Focus Areas**
+- Digital Forensics
+- Incident Reconstruction
+- Evidence Management
+- Chain of Custody
+- MITRE ATT&CK Mapping
 
-### ⚙️ Software Engineering
+[![Repository](https://img.shields.io/badge/Explore%20Project-CARE-06B6D4?style=for-the-badge&logo=github)](https://github.com/Sheha-75/CARE---Cyber-Attack-Reconstruction-Engine)
 
-- Backend Engineering
-- REST API Development
-- Database Architecture
-- Secure Application Development
-- Full-Stack Development
-- DevSecOps Fundamentals
+### 03 / UrbanFlow AI
+**Urban Mobility Analytics & Predictive Operations**
 
-</td>
-</tr>
-</table>
+A collaborative machine-learning project developed for SLIIT Codefest Datathon 2026. Processes large-scale taxi-trip records to support mobility analytics, fare estimation and trip-duration forecasting.
 
----
+**Focus Areas**
+- Large-Scale Data Processing
+- Machine Learning
+- Predictive Analytics
+- Operational Dashboards
 
-## 03 / FEATURED PROJECTS
+[![Repository](https://img.shields.io/badge/Explore%20Project-UrbanFlow__AI-8B5CF6?style=for-the-badge&logo=github)](https://github.com/Sheha-75/UrbanFlow_AI)
 
-### 01. CARE — Cyber Attack Reconstruction Engine
+### 04 / Last-Commit
+**AI-Powered Financial Fraud Detection & Cybersecurity Monitoring**
 
-**AI-Assisted Digital Forensics & Incident Response Platform**
+A financial technology and cybersecurity project developed for SLIIT Mini Hackathon 2026.
 
-An intelligent forensic investigation platform designed to support incident reconstruction, evidence management, investigation workflows and security analysis.
+**Focus Areas**
+- Financial Fraud Detection
+- AI-Based Security Monitoring
+- Financial Technology
+- Security Analytics
 
-**Engineering Stack**
+[![Repository](https://img.shields.io/badge/Explore%20Project-Last--Commit-06B6D4?style=for-the-badge&logo=github)](https://github.com/Sheha-75/Last-Commit)
 
-`Java 21` `Spring Boot` `Spring Security` `PostgreSQL` `Python` `React` `TypeScript` `AI`
+### 05 / DevSecOps Engineering
+**IE3142 – DevSecOps Project**
 
-**Core Engineering Areas**
-- Digital forensic investigation workflows.
-- Evidence preservation and chain of custody.
-- Incident reconstruction and analysis.
-- MITRE ATT&CK mapping.
-- AI-assisted forensic investigation.
+A practical project focused on building and securing a DevSecOps pipeline.
 
----
+[![Repository](https://img.shields.io/badge/Explore%20Project-DevSecOps-8B5CF6?style=for-the-badge&logo=github)](https://github.com/Sheha-75/IE3142-DevSecOps-Project)
 
-### 02. SentinelGRC — AI-Driven Governance, Risk & Compliance
+### 06 / AI Cybersecurity System
+**AI-Based Authentication & Cybersecurity Attack Simulations**
 
-**Intelligent Enterprise GRC Platform**
+An AI-based authentication project exploring intelligent security mechanisms and cybersecurity attack simulations.
 
-An AI-assisted governance platform focused on continuous compliance, security risk management, evidence mapping and enterprise information security governance.
-
-**Engineering Stack**
-
-`Python` `FastAPI` `Ollama` `Spring Boot` `PostgreSQL` `React` `TypeScript`
-
-**Core Engineering Areas**
-- AI-assisted compliance analysis.
-- Security risk register management.
-- Evidence collection and traceability.
-- Continuous compliance monitoring.
-- Governance workflows and audit readiness.
+[![Repository](https://img.shields.io/badge/Explore%20Project-AI--Cybersecurity--System-06B6D4?style=for-the-badge&logo=github)](https://github.com/Sheha-75/AI-Cybersecurity-System)
 
 ---
 
-### 03. SentinelAI — AI-Powered Network Threat Detection
+## 04. ADDITIONAL PROJECTS
 
-**Intelligent Network Security & Threat Analytics**
-
-A machine-learning-focused cybersecurity platform exploring network traffic analysis, anomaly detection and intelligent threat identification.
-
-**Engineering Stack**
-
-`Python` `Scikit-learn` `XGBoost` `Pandas` `NumPy` `Machine Learning`
-
-**Core Engineering Areas**
-- Network traffic analysis.
-- ML-based threat classification.
-- Anomaly detection.
-- Security analytics.
-- Intelligent threat identification.
+| Repository | Engineering Focus |
+|---|---|
+| [Network Traffic Analysis Lab](https://github.com/Sheha-75/Network-Traffic-Analysis-Lab) | Network Monitoring & Packet Analysis |
+| [OIBSIP](https://github.com/Sheha-75/OIBSIP) | Cybersecurity Practical Projects |
+| [sentinel-financial](https://github.com/Sheha-75/sentinel-financial) | Financial Technology & Full-Stack Development |
+| [ie2102-mini-project](https://github.com/Sheha-75/ie2102-mini-project) | TCP Socket Programming |
+| [VendixOrderDemo](https://github.com/Sheha-75/VendixOrderDemo) | Frontend Development |
 
 ---
 
-### 04. UrbanFlow AI — Urban Mobility Analytics
-
-**Urban Mobility & Predictive Operations**
-
-An urban mobility analytics project developed for SLIIT Codefest Datathon 2026 in a two-person team.
-
-The project processes approximately 48.6 million taxi-trip records, covering 265 taxi zones, through a data-quality and machine-learning pipeline.
-
-**Engineering Stack**
-
-`Python` `Pandas` `PyArrow` `Scikit-learn` `FastAPI` `React` `TypeScript` `Leaflet`
-
-**Core Engineering Areas**
-- Large-scale trip data quality analysis.
-- Gradient Boosting regression.
-- Fare and trip-duration forecasting.
-- Zone-level demand insights.
-- Interactive operational dashboard.
-
-[![Repository](https://img.shields.io/badge/Explore%20Repository-UrbanFlow__AI-8B5CF6?style=for-the-badge&logo=github)](https://github.com/Sheha-75/UrbanFlow_AI)
-
----
-
-## 04 / TECHNOLOGY STACK
+## 05. TECHNOLOGY STACK
 
 ### Programming Languages
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,c" />
-</p>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
 ### Frameworks & Development
 
-<p>
-<img src="https://skillicons.dev/icons?i=spring,react,nodejs,express,fastapi,vite" />
-</p>
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-### Databases & Infrastructure
+### AI & Data Science
 
-<p>
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,docker,git,github,linux" />
-</p>
+![Scikit Learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-337AB7?style=flat-square)
 
-### AI, Data & Security
+### Cybersecurity & Infrastructure
 
-<p>
-<img src="https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" />
-<img src="https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=flat-square&logo=pandas&logoColor=white" />
-<img src="https://img.shields.io/badge/XGBoost-ML%20Framework-337AB7?style=flat-square" />
-<img src="https://img.shields.io/badge/Wireshark-Network%20Analysis-1679A7?style=flat-square&logo=wireshark&logoColor=white" />
-<img src="https://img.shields.io/badge/Nmap-Network%20Discovery-4682B4?style=flat-square" />
-<img src="https://img.shields.io/badge/Kali%20Linux-Security-557C94?style=flat-square&logo=kalilinux&logoColor=white" />
-</p>
-
----
-
-## 05 / GRC & SECURITY FRAMEWORKS
-
-| Framework / Discipline | Focus |
-|---|---|
-| ISO/IEC 27001 | Information Security Management |
-| NIST CSF | Cybersecurity Risk Management |
-| MITRE ATT&CK | Adversary Tactics & Techniques |
-| Digital Forensics | Evidence Management |
-| Security Risk Assessment | Risk Identification & Treatment |
-| AI Governance | Responsible & Secure AI Systems |
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 ---
 
-## 06 / GITHUB ANALYTICS
+## 06. GOVERNANCE & SECURITY FRAMEWORKS
+
+- ISO/IEC 27001 – Information Security Management
+- NIST Cybersecurity Framework – Cybersecurity Risk Management
+- MITRE ATT&CK – Adversary Tactics and Techniques
+- Security Risk Assessment – Risk Identification and Treatment
+- Digital Forensics – Evidence Preservation and Investigation
+- AI Governance – Responsible AI and Risk Management
+
+---
+
+## 07. GITHUB ANALYTICS
 
 <div align="center">
 
@@ -240,26 +188,26 @@ The project processes approximately 48.6 million taxi-trip records, covering 265
 
 ---
 
-## 07 / CURRENT FOCUS
+## 08. CURRENT ENGINEERING FOCUS
 
-- Advancing cybersecurity engineering and GRC expertise.
-- Developing AI-powered security and compliance solutions.
-- Exploring secure AI architecture and AI governance.
-- Building practical digital forensics and incident response systems.
-- Strengthening cloud security and DevSecOps capabilities.
-- Contributing to collaborative engineering and innovation projects.
+- Developing intelligent cybersecurity solutions.
+- Exploring AI governance and enterprise risk management.
+- Advancing digital forensics and incident response capabilities.
+- Strengthening secure application architecture.
+- Exploring cloud security and DevSecOps.
+- Building practical AI-powered security applications.
 
 ---
 
-## 08 / LET'S CONNECT
+## 09. CONNECT WITH ME
 
-I'm interested in collaborating on projects involving cybersecurity, artificial intelligence, information security, GRC and secure software engineering.
+I'm open to meaningful collaboration, technical discussions and opportunities in cybersecurity, AI, information security and GRC.
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sheha-75)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Sheha-75)
 
-**Building Secure Technology · Engineering Intelligent Systems · Advancing Digital Trust**
+**BUILDING SECURE TECHNOLOGY. ENGINEERING INTELLIGENT SYSTEMS.**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:4C1D95,100:09090F&height=100&section=footer" width="100%" />
 
