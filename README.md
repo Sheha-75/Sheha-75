@@ -2,6 +2,10 @@
 
 <img src="assets/profile-hero.png" width="100%" alt="Shehani Lakshika Chandrakumar — premium cybersecurity, AI and GRC portfolio banner"/>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=B96A73&center=true&vCenter=true&width=750&lines=Cybersecurity+%7C+AI+%7C+GRC;Security+Engineering+%7C+Digital+Forensics;Building+Secure+and+Intelligent+Systems" />
+</p>
+
 **CYBERSECURITY ENGINEERING · ARTIFICIAL INTELLIGENCE · GOVERNANCE, RISK & COMPLIANCE**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Portfolio-7F1D2D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sheha-75)
